@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Puzzle</title>
+<link rel="stylesheet" href="../common.css">
+<link rel="stylesheet" href="style.css">
+<script src="../topbar.js" data-title="Puzzle"></script>
+</head>
+<body class="game">
+<div id="table">
+    <canvas id="c"></canvas>
+    <div id="tools">
+        <button id="bPick">Obrazki</button>
+        <button id="bPrev">Podgląd</button>
+        <button id="bHint">Podpowiedź</button>
+        <button id="bMix">Rozsyp</button>
+        <div id="info"></div>
+    </div>
+    <div id="win"><span id="winText"></span><button id="bAgain">Jeszcze raz</button><button id="bNext">Inny obrazek</button></div>
+    <div id="preview"><canvas id="pv"></canvas></div>
+    <div id="picker"></div>
+</div>
+<script src="jigsaw.js"></script>
+<script src="pictures.js"></script>
+<script src="puzzle.js"></script>
+</body>
+</html>

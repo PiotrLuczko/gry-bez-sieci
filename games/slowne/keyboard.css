@@ -1,0 +1,11 @@
+.wk { display: flex; flex-direction: column; gap: 7px; align-items: center; }
+.wkrow { display: flex; gap: 6px; }
+.wkey { min-width: 52px; height: 52px; padding: 0 4px; font: bold 26px sans-serif; color: #fff; background: #3a4656; border: 0; border-radius: 8px; text-transform: uppercase; }
+.wkey.wide { min-width: 96px; font-size: 19px; text-transform: none; background: #2f3a48; }
+.wkey.ok { background: #2f9e6a; }
+.wkey:active { background: #5a6c85; }
+.wkey.absent { background: #22282f; color: #6d7783; }
+.wkey.present { background: #b8860b; }
+.wkey.correct { background: #2f9e6a; }
+.wkey.used { background: #22282f; color: #6d7783; }
+.wkey:disabled { opacity: .5; }

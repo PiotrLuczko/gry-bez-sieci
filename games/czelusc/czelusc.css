@@ -1,0 +1,11 @@
+#area { position: absolute; top: 64px; left: 0; right: 0; bottom: 0; overflow: hidden; touch-action: none; background: #0d0907; }
+#gl, #hud { position: absolute; left: 0; top: 0; }
+#hud { z-index: 2; touch-action: none; }
+#ov { z-index: 10; background: rgba(10, 5, 3, .8); }
+.cztitle { font-size: 54px; color: #e8a050; letter-spacing: 2px; text-shadow: 0 3px 0 #000; margin-bottom: 10px; }
+.czsub { font-size: 22px; font-weight: normal; color: #d8c8b0; margin: 10px 20px; }
+.czrow { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 18px 20px; }
+.czbtn { min-width: 220px; height: 72px; padding: 0 22px; border: 0; border-radius: 14px; background: #4a3624; color: #fff; font: bold 22px Roboto, "Droid Sans", sans-serif; }
+.czbtn.main { background: #a8461e; }
+.czbtn:active { background: #6a5038; }
+.czbtn.main:active { background: #c85a28; }

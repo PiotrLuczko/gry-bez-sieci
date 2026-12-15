@@ -1,0 +1,11 @@
+#table {
+    position: absolute; top: 64px; left: 0; right: 0; bottom: 0; overflow: hidden; touch-action: none;
+    background: radial-gradient(ellipse at 50% 45%, #1f8a4a 0%, #0c5a2c 100%);
+}
+#c { position: absolute; left: 0; top: 0; }
+#toast {
+    position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); padding: 12px 22px; display: none; z-index: 40;
+    background: rgba(0, 0, 0, .82); color: #fff; border-radius: 10px; font: bold 22px sans-serif; white-space: nowrap;
+}
+#toast.show { display: block; }
+#kbar .ktitle { font-size: 20px !important; }

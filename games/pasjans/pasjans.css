@@ -1,0 +1,24 @@
+#table {
+    position: absolute; top: 64px; left: 0; right: 0; bottom: 0; overflow: hidden;
+    background: radial-gradient(ellipse at 50% 40%, #1f9a38 0%, #0f6a22 100%);
+    touch-action: none;
+}
+.slot { position: absolute; border: 2px dashed rgba(255, 255, 255, .28); border-radius: 8px; box-sizing: border-box; }
+.slot.found::after {
+    content: "A"; position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%);
+    text-align: center; color: rgba(255, 255, 255, .28); font: bold 30px sans-serif;
+}
+.card {
+    position: absolute; border-radius: 6px; box-shadow: 0 1px 3px rgba(0, 0, 0, .5);
+    -webkit-user-drag: none; user-select: none;
+    transition: left .16s ease, top .16s ease;
+}
+.card.sel { box-shadow: 0 0 0 4px #ffd54f, 0 0 12px 4px rgba(255, 213, 79, .85); }
+.card.nomove { transition: none; }
+#toast {
+    position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%); padding: 12px 22px; display: none; z-index: 40;
+    background: rgba(0, 0, 0, .8); color: #fff; border-radius: 10px; font: bold 22px sans-serif;
+}
+#toast.show { display: block; }
+
+#kbar .ktitle { font-size: 18px !important; }

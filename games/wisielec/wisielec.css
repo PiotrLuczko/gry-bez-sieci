@@ -1,0 +1,9 @@
+.stage { gap: 26px; align-items: center; }
+#left { text-align: center; }
+#c { display: block; background: #26303b; border-radius: 12px; }
+#score { margin-top: 8px; font: 18px sans-serif; color: #b8c2cf; }
+#right { width: 590px; }
+#cat { text-align: center; font: bold 22px sans-serif; color: #ffe082; margin-bottom: 14px; }
+#word { display: flex; justify-content: center; gap: 6px; margin-bottom: 22px; min-height: 60px; flex-wrap: nowrap; }
+.slot { width: 42px; height: 56px; box-sizing: border-box; border-bottom: 4px solid #8a97a8; text-align: center; font: bold 36px/52px sans-serif; text-transform: uppercase; color: #fff; }
+.slot.miss { color: #e57373; border-color: #e57373; }

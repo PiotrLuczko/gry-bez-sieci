@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Wąż</title>
+<link rel="stylesheet" href="../common.css">
+<script src="../topbar.js" data-title="Wąż"></script>
+</head>
+<body class="game">
+<div class="stage">
+    <div style="position:relative">
+        <canvas id="c"></canvas>
+        <div class="overlay" id="ov"></div>
+    </div>
+    <div>
+        <div class="info">Wynik<b id="score">0</b>Rekord<b id="best">0</b></div>
+        <div class="pad" style="grid-template-columns:repeat(3,84px);grid-template-rows:repeat(3,84px)">
+            <span></span><button data-d="u">&#9650;</button><span></span>
+            <button data-d="l">&#9664;</button><span></span><button data-d="r">&#9654;</button>
+            <span></span><button data-d="d">&#9660;</button><span></span>
+        </div>
+    </div>
+</div>
+<script src="snake.js"></script>
+</body>
+</html>

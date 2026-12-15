@@ -1,0 +1,12 @@
+#table { position: absolute; top: 64px; left: 0; right: 0; bottom: 0; overflow: hidden; touch-action: none; background: #16202b; }
+#c { position: absolute; left: 0; top: 0; }
+#controls { position: absolute; right: 24px; top: 150px; width: 250px; display: flex; flex-direction: column; gap: 12px; }
+#controls button { height: 56px; font: bold 22px sans-serif; color: #fff; background: #2f3a48; border: 0; border-radius: 12px; }
+#controls button.go { background: #2f9e6a; }
+#controls button:disabled { opacity: .35; }
+#controls button:active { background: #465469; }
+#toast {
+    position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); padding: 10px 20px; display: none; z-index: 40;
+    background: rgba(0, 0, 0, .85); color: #fff; border-radius: 10px; font: bold 22px sans-serif; white-space: nowrap;
+}
+#toast.show { display: block; }

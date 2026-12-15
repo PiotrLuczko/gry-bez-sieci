@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Gry bez sieci</title>
+<link rel="stylesheet" href="common.css">
+<script src="topbar.js" data-title="Gry bez sieci" data-nogames></script>
+<style>
+    body { padding: 84px 20px 30px; }
+    h2 { margin: 26px 6px 12px; font-size: 26px; color: #9bb0c8; font-weight: bold; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+    .grid a { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 84px; padding: 10px;
+        border-radius: 16px; color: #fff; text-decoration: none; font-size: 22px; font-weight: bold; background: #2f3a48; }
+    .grid a:active { background: #465469; }
+    .grid a.big { background: #2f9e6a; min-height: 130px; font-size: 32px; }
+    .grid a.big:active { background: #3dbb82; }
+    .credit { margin: 30px 6px 0; font-size: 16px; color: #7d8a9a; }
+</style>
+</head>
+<body>
+<h2>Zręcznościowe</h2>
+<div class="grid">
+    <a class="big" href="snake/index.html">Wąż</a>
+    <a class="big" href="klocki/index.html">Klocki</a>
+    <a class="big" href="odbijanka/index.html">Odbijanka</a>
+    <a class="big" href="posterunek/index.html">Posterunek</a>
+    <a class="big" href="poscig/index.html">Pościg</a>
+    <a class="big" href="pinball/index.html">Pinball</a>
+    <a class="big" href="czelusc/index.html">Czeluść (strzelanka 3D)</a>
+</div>
+<h2>Logiczne</h2>
+<div class="grid">
+    <a class="big" href="puzzle/index.html">Puzzle</a>
+    <a class="big" href="memory/index.html">Memory</a>
+    <a class="big" href="przelewanka/index.html">Przelewanka</a>
+    <a class="big" href="madzong/index.html">Madżong</a>
+    <a class="big" href="kulki/index.html">Kulki</a>
+    <a class="big" href="tetravex/index.html">Tetravex</a>
+    <a class="big" href="sokoban/index.html">Sokoban</a>
+</div>
+<h2>Planszowe: gra z komputerem</h2>
+<div class="grid">
+    <a class="big" href="szachy/index.html">Szachy</a>
+    <a class="big" href="warcaby/index.html">Warcaby</a>
+    <a class="big" href="statki/index.html">Statki</a>
+</div>
+<h2>Karty</h2>
+<div class="grid" id="cards">
+    <a class="big" href="poker/index.html">Poker (Texas Hold'em)</a>
+    <a class="big" href="kierki/index.html">Kierki</a>
+    <a class="big" href="oczko/index.html">Blackjack (Oczko)</a>
+    <a class="big" href="wojna/index.html">Wojna</a>
+    <a class="big" href="pasjans/index.html?game=klondike3">Klondike (3 karty)</a>
+    <a class="big" href="pasjans/index.html?game=klondike1">Klondike (1 karta)</a>
+    <a class="big" href="pasjans/index.html?game=freecell">FreeCell</a>
+    <a class="big" href="pasjans/index.html?game=spider1">Pająk (1 kolor)</a>
+    <a href="pasjans/index.html?game=spider2">Pająk (2 kolory)</a>
+    <a href="pasjans/index.html?game=spider4">Pająk (4 kolory)</a>
+</div>
+<h2>Słowne</h2>
+<div class="grid">
+    <a class="big" href="wisielec/index.html">Wisielec</a>
+    <a class="big" href="piec-liter/index.html">Pięć liter</a>
+</div>
+<p class="credit">Grafika kart (talia Dondorf): projekt Solitairey, Paul Harrington (licencja FreeBSD, zob. licenses/).</p>
+</body>
+</html>

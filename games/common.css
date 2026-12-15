@@ -1,0 +1,39 @@
+/* Shared kiosk skin for the simple games (Snake, Klocki, Memory) and the games hub. Landscape tablet, touch first. */
+html, body {
+    margin: 0; min-height: 100%;
+    background: #1d2229; color: #e8eaed;
+    font-family: Roboto, "Droid Sans", sans-serif;
+    -webkit-user-select: none; user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+body.game { overflow: hidden; height: 100%; touch-action: none; }
+
+#kbar {
+    position: fixed; top: 0; left: 0; right: 0; height: 64px; z-index: 30;
+    display: flex; align-items: center; gap: 10px; padding: 0 10px; box-sizing: border-box;
+    background: #11151a;
+}
+#kbar a, #kbar button {
+    height: 48px; padding: 0 18px; box-sizing: border-box;
+    display: flex; align-items: center; justify-content: center;
+    font: bold 20px Roboto, "Droid Sans", sans-serif; color: #fff; text-decoration: none;
+    background: #2f3a48; border: 0; border-radius: 8px;
+}
+#kbar a:active, #kbar button:active { background: #465469; }
+#kbar .ktitle { flex: 1; text-align: center; font-size: 24px; font-weight: bold; }
+
+.stage { position: absolute; top: 64px; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; gap: 24px; }
+.pad { display: grid; gap: 10px; }
+.pad button, .bigbtn {
+    width: 84px; height: 84px; font: bold 32px Roboto, "Droid Sans", sans-serif; color: #fff;
+    background: #2f3a48; border: 0; border-radius: 14px;
+}
+.pad button:active, .bigbtn:active { background: #465469; }
+.info { min-width: 150px; text-align: center; font-size: 20px; line-height: 1.4; }
+.info b { font-size: 30px; display: block; }
+.overlay {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0; display: none;
+    align-items: center; justify-content: center; text-align: center;
+    background: rgba(0, 0, 0, .65); font-size: 28px; font-weight: bold; line-height: 1.5;
+}
+.overlay.show { display: flex; }

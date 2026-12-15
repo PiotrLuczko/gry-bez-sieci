@@ -1,0 +1,16 @@
+#table { position: absolute; top: 64px; left: 0; right: 0; bottom: 0; overflow: hidden; touch-action: none; background: #262421; }
+#c { position: absolute; left: 0; top: 0; }
+#side { position: absolute; right: 16px; top: 16px; width: 230px; }
+#status { min-height: 130px; font: bold 22px sans-serif; color: #ffe082; line-height: 1.35; margin-bottom: 10px; }
+#controls { display: flex; flex-direction: column; gap: 10px; }
+#controls button { height: 52px; font: bold 19px sans-serif; color: #fff; background: #4a4640; border: 0; border-radius: 10px; }
+#controls button:active { background: #6b665d; }
+#promo { position: absolute; display: none; z-index: 20; padding: 10px; gap: 10px; background: rgba(20, 20, 20, .95); border: 3px solid #ffd54f; border-radius: 12px; }
+#promo.show { display: flex; }
+#promo canvas { width: 84px; height: 84px; background: #d9c39a; border-radius: 8px; }
+#promo canvas:active { background: #f2e2b8; }
+#toast {
+    position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); padding: 10px 20px; display: none; z-index: 40;
+    background: rgba(0, 0, 0, .85); color: #fff; border-radius: 10px; font: bold 21px sans-serif; white-space: nowrap;
+}
+#toast.show { display: block; }

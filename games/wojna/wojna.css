@@ -1,0 +1,14 @@
+#table {
+    position: absolute; top: 64px; left: 0; right: 0; bottom: 0; overflow: hidden;
+    background: radial-gradient(ellipse at 50% 40%, #1f9a38 0%, #0f6a22 100%);
+}
+.row { position: absolute; left: 0; right: 0; height: 140px; }
+#cpu { top: 10px; }
+#me { top: 236px; }
+.row img { position: absolute; top: 0; border-radius: 6px; box-shadow: 0 1px 4px rgba(0, 0, 0, .6); }
+.row .count { position: absolute; top: 46px; width: 90px; text-align: center; font: bold 26px sans-serif; color: #fff; text-shadow: 0 1px 3px #000; }
+#msg { position: absolute; left: 0; right: 0; top: 176px; text-align: center; font: bold 26px sans-serif; color: #fff; text-shadow: 0 2px 4px #000; }
+#controls { position: absolute; left: 0; right: 0; bottom: 16px; display: flex; gap: 14px; justify-content: center; }
+#controls button { min-width: 170px; height: 62px; padding: 0 22px; font: bold 24px sans-serif; color: #fff; background: #2f3a48; border: 0; border-radius: 12px; }
+#controls button.go { background: #2f9e6a; }
+#controls button:active { background: #465469; }

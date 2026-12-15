@@ -1,0 +1,19 @@
+#table {
+    position: absolute; top: 64px; left: 0; right: 0; bottom: 0; overflow: hidden;
+    background: radial-gradient(ellipse at 50% 40%, #1f9a38 0%, #0f6a22 100%);
+}
+#bank { position: absolute; top: 8px; right: 14px; font: bold 22px sans-serif; color: #ffe082; text-align: right; line-height: 1.35; }
+.hand { position: absolute; left: 0; right: 0; height: 140px; }
+.hand .label { position: absolute; left: 14px; top: 0; font: bold 20px sans-serif; color: #fff; text-shadow: 0 1px 2px #000; }
+.hand img { position: absolute; border-radius: 6px; box-shadow: 0 1px 4px rgba(0, 0, 0, .6); top: 0; }
+#dealer { top: 12px; }
+#player { top: 232px; }
+#msg { position: absolute; left: 0; right: 0; top: 176px; text-align: center; font: bold 28px sans-serif; color: #fff; text-shadow: 0 2px 4px #000; }
+#controls { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+#controls button {
+    min-width: 110px; height: 58px; padding: 0 18px; font: bold 22px sans-serif; color: #fff; background: #2f3a48; border: 0; border-radius: 12px;
+}
+#controls button:active { background: #465469; }
+#controls button.go { background: #2f9e6a; }
+#controls button.chip { background: #b8860b; border-radius: 30px; min-width: 84px; }
+#controls button:disabled { opacity: .35; }

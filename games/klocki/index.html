@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Klocki</title>
+<link rel="stylesheet" href="../common.css">
+<script src="../topbar.js" data-title="Klocki"></script>
+</head>
+<body class="game">
+<div class="stage">
+    <div class="pad" style="grid-template-columns:repeat(2,84px)">
+        <button id="left">&#9664;</button><button id="right">&#9654;</button>
+    </div>
+    <div style="position:relative">
+        <canvas id="board"></canvas>
+        <div class="overlay" id="ov"></div>
+    </div>
+    <div class="info">
+        Następny<canvas id="next" style="display:block;margin:6px auto 14px"></canvas>
+        Wynik<b id="score">0</b>
+        Linie<b id="lines">0</b>
+        Poziom<b id="level">1</b>
+    </div>
+    <div class="pad" style="grid-template-columns:repeat(2,84px)">
+        <button id="rot" style="grid-column:1 / span 2;width:178px;font-size:26px">&#8635; Obróć</button>
+        <button id="down">&#9660;</button><button id="drop">&#9660;&#9660;</button>
+    </div>
+</div>
+<script src="klocki.js"></script>
+</body>
+</html>

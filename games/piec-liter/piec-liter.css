@@ -1,0 +1,11 @@
+.stage { gap: 34px; }
+#grid { display: grid; grid-template-columns: repeat(5, 54px); grid-template-rows: repeat(6, 54px); gap: 6px; }
+.tile { width: 54px; height: 54px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font: bold 30px sans-serif; text-transform: uppercase; border: 2px solid #4a5666; border-radius: 6px; color: #fff; }
+.tile.filled { border-color: #8a97a8; }
+.tile.absent { background: #2a3038; border-color: #2a3038; color: #9aa4b1; }
+.tile.present { background: #b8860b; border-color: #b8860b; }
+.tile.correct { background: #2f9e6a; border-color: #2f9e6a; }
+#side { width: 580px; }
+#hint { font: 17px sans-serif; color: #b8c2cf; text-align: center; margin-bottom: 14px; line-height: 1.4; }
+#toast { position: absolute; left: 50%; top: 84px; transform: translateX(-50%); padding: 10px 20px; display: none; z-index: 40; background: rgba(0, 0, 0, .85); color: #fff; border-radius: 10px; font: bold 21px sans-serif; white-space: nowrap; }
+#toast.show { display: block; }

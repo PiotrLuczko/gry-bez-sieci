@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Poker</title>
+<link rel="stylesheet" href="../common.css">
+<link rel="stylesheet" href="poker.css">
+<script src="../topbar.js" data-title="Poker Texas Hold'em"></script>
+</head>
+<body class="game">
+<div id="table">
+    <div id="info"></div>
+    <div id="pot"></div>
+    <div id="board"></div>
+    <div id="msg"></div>
+    <div id="seat1" class="seat"></div>
+    <div id="seat2" class="seat"></div>
+    <div id="seat3" class="seat"></div>
+    <div id="seat0" class="seat me"></div>
+    <div id="controls"></div>
+</div>
+<div class="overlay" id="ov" style="top:64px"></div>
+<script src="engine.js"></script>
+<script src="poker.js"></script>
+</body>
+</html>

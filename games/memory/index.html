@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Memory</title>
+<link rel="stylesheet" href="../common.css">
+<script src="../topbar.js" data-title="Memory"></script>
+<style>
+    #grid { display: grid; gap: 14px; }
+    .card { position: relative; border-radius: 16px; background: #3f7ad8; font-size: 64px; display: flex; align-items: center; justify-content: center; color: #fff; }
+    .card.up { background: #f4f1e8; }
+    .card.done { background: #2f6b3a; }
+    .card span { visibility: hidden; }
+    .card.up span, .card.done span { visibility: visible; }
+</style>
+</head>
+<body class="game">
+<div class="stage" style="flex-direction:column;gap:10px">
+    <div class="info" style="min-width:0;line-height:1.2;font-size:24px">Ruchy: <span id="moves">0</span></div>
+    <div id="grid"></div>
+    <div class="overlay" id="ov"></div>
+</div>
+<script src="memory.js"></script>
+</body>
+</html>

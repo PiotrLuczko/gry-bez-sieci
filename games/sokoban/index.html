@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Sokoban</title>
+<link rel="stylesheet" href="../common.css">
+<link rel="stylesheet" href="sokoban.css">
+<script src="../topbar.js" data-title="Sokoban"></script>
+</head>
+<body class="game">
+<div id="table">
+    <canvas id="c"></canvas>
+    <div id="panel">
+        <div id="lvl">Poziom 1</div>
+        <div id="stats"></div>
+        <button id="bUndo">Cofnij</button>
+        <button id="bReset">Od nowa</button>
+        <button id="bSol">Rozwiązanie</button>
+        <button id="bLevels">Poziomy</button>
+    </div>
+    <div id="picker"></div>
+    <div id="toast"></div>
+</div>
+<div class="overlay" id="ov" style="top:64px"></div>
+<script src="levels.js"></script>
+<script src="sokoban.js"></script>
+</body>
+</html>
