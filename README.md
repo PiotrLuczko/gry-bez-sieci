@@ -8,7 +8,9 @@ that works as an offline kiosk, so they are laid out for a 960×600 landscape to
 run in any modern browser. The games are in Polish.
 
 Apart from the playing cards, the graphics are drawn in code and the sounds are synthesized with
-Web Audio: there are no image or sound files.
+Web Audio: the games use no image or sound files.
+
+![The games menu, Czeluść, Pinball, Szachy, Madżong, Klondike, Poker, Sokoban and Puzzle](docs/images/games.jpg)
 
 ## Playing
 

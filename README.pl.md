@@ -7,7 +7,9 @@ Napisałem je na stary tablet Samsung Galaxy Tab A 7.0 (Android 5.1), który sł
 więc są ułożone pod dotykowy ekran 960×600 w poziomie, ale działają w każdej nowoczesnej przeglądarce.
 
 Poza kartami do gry cała grafika jest rysowana w kodzie, a dźwięki są syntezowane przez Web Audio:
-w repozytorium nie ma plików z obrazkami ani dźwiękami.
+gry nie korzystają z plików z obrazkami ani dźwiękami.
+
+![Menu gier, Czeluść, Pinball, Szachy, Madżong, Klondike, Poker, Sokoban i Puzzle](docs/images/games.jpg)
 
 ## Jak grać
 
