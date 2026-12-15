@@ -55,7 +55,7 @@
         T.laneX = LANE_X; T.laneRest = LANE_REST; T.arch = arch;
 
         // ---- game state -------------------------------------------------------------------------------------------------
-        T.events = []; T.score = 0; T.balls = 3; T.ballNo = 1; T.mult = 1; T.state = 'plunger'; T.charge = 0; T.charging = false; T.saveT = 0; T.over = false; T.extraGiven = false;
+        T.events = []; T.score = 0; T.balls = 3; T.ballNo = 1; T.mult = 1; T.state = 'plunger'; T.charge = 0; T.charging = false; T.saveT = 0; T.saveUsed = false; T.over = false; T.extraGiven = false;
         T.ball = { x: LANE_X, y: LANE_REST, vx: 0, vy: 0 }; T.trail = []; T.stuckT = 0; T.playT = 0; T.bonusInfo = null; T.hits = 0; T.acc = 0; T.msgT = 0;
         function ev(name, data) { T.events.push({ name: name, data: data }); }
         T.ev = ev;
@@ -63,7 +63,7 @@
 
         function newBall() { T.ball.x = LANE_X; T.ball.y = LANE_REST; T.ball.vx = 0; T.ball.vy = 0; T.state = 'plunger'; T.charge = 0; T.charging = false; T.trail.length = 0; T.stuckT = 0; }
         T.reset = function () {
-            T.score = 0; T.balls = 3; T.ballNo = 1; T.mult = 1; T.over = false; T.extraGiven = false; T.hits = 0;
+            T.score = 0; T.balls = 3; T.ballNo = 1; T.mult = 1; T.over = false; T.extraGiven = false; T.hits = 0; T.saveUsed = false;
             T.lanes.forEach(function (l) { l.lit = false; }); T.targets.forEach(function (t) { t.lit = false; }); T.saucer.state = 'idle'; newBall(); T.events.length = 0;
         };
         T.setFlipper = function (side, on) { var f = flippers[side === 'l' ? 0 : 1]; if (on && !f.on && !T.over) ev('flip', side); f.on = on && !T.over; };
@@ -72,7 +72,7 @@
             if (on) { T.charging = true; } else if (T.charging) { launch(); }
         };
         function launch() {
-            var p = Math.max(0.1, T.charge); T.charging = false; T.ball.vx = 0; T.ball.vy = -(700 + 900 * p); T.state = 'play'; T.saveT = 9; T.playT = 0; T.charge = 0; ev('launch', p);
+            var p = Math.max(0.1, T.charge); T.charging = false; T.ball.vx = 0; T.ball.vy = -(700 + 900 * p); T.state = 'play'; T.saveT = T.saveUsed ? 0 : 9; T.playT = 0; T.charge = 0; ev('launch', p);
         }
         T.launch = function (p) { if (T.state !== 'plunger') return; T.charge = p === undefined ? 1 : p; launch(); };
 
@@ -160,9 +160,10 @@
             if (b.y > H + 30) drain();
         }
         function drain() {
-            if (T.saveT > 0) { ev('save'); T.msgT = 1.4; T.msg = 'Ratunek kuli!'; newBall(); return; }
+            // the ball save returns a ball once; the ball it gives back has no save of its own
+            if (T.saveT > 0) { ev('save'); T.saveUsed = true; T.msgT = 1.4; T.msg = 'Ratunek kuli!'; newBall(); return; }
             ev('drain'); var bonus = 1000 * T.mult; T.bonusInfo = { bonus: bonus, mult: T.mult }; add(bonus, false);
-            T.balls--; T.mult = 1; T.lanes.forEach(function (l) { l.lit = false; });
+            T.balls--; T.mult = 1; T.saveUsed = false; T.lanes.forEach(function (l) { l.lit = false; });
             if (T.balls <= 0) { T.over = true; T.state = 'over'; ev('over'); } else { T.ballNo++; newBall(); ev('nextball'); }
         }
         T.step = function (dt) {

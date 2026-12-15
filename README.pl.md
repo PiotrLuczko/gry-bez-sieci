@@ -54,6 +54,20 @@ Generatory w `tools/`:
 - `make_words.py` buduje listy słów z list pisanych ręcznie;
 - `fetch_cards.sh` pobiera obrazki kart.
 
+## Testy
+
+Silniki, które nie potrzebują strony, mają testy w Node 22 lub nowszym, bez instalowania
+czegokolwiek:
+
+```
+npm test
+```
+
+Testy porównują ruchy szachów i warcabów z opublikowanymi wynikami perft, wszystkie pięciokartowe
+układy pokera z ich znanymi liczebnościami, sprawdzają zasady Kierek, fizykę pinballa w całych
+symulowanych grach, każde zapisane rozwiązanie Sokobana, listy słów i dopasowywanie puzzli.
+GitHub Actions uruchamia je przy każdym pushu.
+
 ## Licencja
 
 MIT, zob. [LICENSE](LICENSE). Obrazki kart (talia Dondorf) pochodzą z projektu

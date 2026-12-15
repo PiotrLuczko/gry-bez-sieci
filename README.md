@@ -55,6 +55,19 @@ The generators in `tools/`:
 - `make_words.py` builds the word lists from hand-written lists;
 - `fetch_cards.sh` downloads the card images.
 
+## Tests
+
+The engines that need no page are tested in Node 22 or newer, with nothing to install:
+
+```
+npm test
+```
+
+The tests check chess and draughts move generation against published perft counts, every
+five-card poker hand against the textbook frequencies, the rules of Kierki, pinball physics over
+whole simulated games, every stored Sokoban solution, the word lists and the jigsaw snapping.
+GitHub Actions runs them on every push.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). The Dondorf card images come from the
