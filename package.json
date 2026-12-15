@@ -1,0 +1,12 @@
+{
+  "name": "gry-bez-sieci",
+  "private": true,
+  "description": "26 offline games in Polish for a touch tablet, in plain HTML, CSS and JavaScript",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
